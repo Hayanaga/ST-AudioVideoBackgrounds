@@ -6,7 +6,7 @@ This is a modified version of Len Anderson's VideoBackgrounds extension for Sill
 
 A slightly hacky way to use video backgrounds in SillyTavern.
 
-# Video Backgrounds
+# MP3 Music Playback
 Added music playback in the background from an mp3 file, I customized this extension mainly because I use it alongside the Landing Page extension (where I have the video background). The background music fades and pauses when you open a chat and resumes when you open the Landing Page again.
 
 ## Installation
@@ -33,5 +33,6 @@ SillyTavern does not support video backgrounds and hence does not allow to uploa
 
 
 ## Requirements
+
 
 SillyTavern version >=1.10.10
